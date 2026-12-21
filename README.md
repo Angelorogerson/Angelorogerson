@@ -91,7 +91,7 @@ I study Kommunikationsinformatik (B.Sc.) at htw saar and live in Kaiserslautern.
 
 ## Toolbox
 
-| | |
+| Area | Tools |
 |---|---|
 | **Backend** | Java · Spring Boot · Python · FastAPI · PHP · Laravel · Node.js |
 | **Frontend** | TypeScript · React · Vite · Tailwind CSS |
