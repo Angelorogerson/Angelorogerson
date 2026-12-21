@@ -30,14 +30,27 @@ I study Kommunikationsinformatik (B.Sc.) at htw saar and live in Kaiserslautern.
 </details>
 
 <details>
-<summary><b>rhex</b> <sub>private repository</sub>: an Android app that breaks personal goals into doable steps, plans the week and helps you keep going with friends, without pressure.<br><code>Kotlin</code> <code>Jetpack Compose</code> <code>Material 3</code> <code>Firebase</code></summary>
+<summary><b><a href="https://workcheck.testseiten.info/">WorkCheck</a></b> <sub>internship project</sub>: guides students from the job ad to the sent application, with AI that does not make things up.<br><code>Laravel 13</code> <code>React 19</code> <code>TypeScript</code> <code>MySQL</code> <code>Mistral AI</code></summary>
+
+> **Evidence**
+> - About 3,840 backend tests (Pest) and 147 E2E tests on 4 screen sizes
+> - PHPStan level 7, strict TypeScript
+> - Golden set of 52 reference cases and 7 fairness pairs for the AI verdict
+> - Sole developer, 393 commits in about 10 weeks
+>
+> Code belongs to the company, so no public repository. The live version is in test mode and needs an invitation code. [Live](https://workcheck.testseiten.info/) · [Case study](https://portfolio-murex-five-26.vercel.app/projekte/workcheck/)
+
+</details>
+
+<details>
+<summary><b><a href="https://rhex-website-seven.vercel.app/">rhex</a></b> <sub>private repository</sub>: an Android app that breaks personal goals into doable steps, plans the week and helps you keep going with friends, without pressure.<br><code>Kotlin</code> <code>Jetpack Compose</code> <code>Material 3</code> <code>Firebase</code></summary>
 
 > **Evidence**
 > - 264 tests: 157 unit, 103 screenshot and 4 Robolectric
 > - Minimum contrast of 4.5 : 1, checked by a test
 > - 3 languages (DE, EN, FR), completeness checked by a test
 >
-> No public repository yet. [Case study with real app screens](https://portfolio-murex-five-26.vercel.app/projekte/rhex/)
+> No public repository yet. [Website](https://rhex-website-seven.vercel.app/) · [Case study](https://portfolio-murex-five-26.vercel.app/projekte/rhex/)
 
 </details>
 
@@ -109,4 +122,4 @@ I study Kommunikationsinformatik (B.Sc.) at htw saar and live in Kaiserslautern.
 
 &nbsp;
 
-<sub>Recently: internship at RobotSpaceship, Mainz (10/2026 – 12/2026). The code belongs to the company, so it is not public; details are on the <a href="https://portfolio-murex-five-26.vercel.app/">portfolio</a>.</sub>
+<sub>Recently: internship at RobotSpaceship, Mainz (10/2026 – 12/2026), where I built WorkCheck.</sub>
