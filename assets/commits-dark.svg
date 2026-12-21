@@ -11,14 +11,14 @@
 </style>
 <rect x=".5" y=".5" width="599" height="421" rx="12" fill="#151b23" stroke="#3d444d"/>
 <text x="24" y="42" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">Recent commits</text>
-<text x="24" y="66" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="14" fill="#9198a1">public activity · 2026-12-21 11:52 UTC</text>
+<text x="24" y="66" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="14" fill="#9198a1">public activity · 2026-12-21 11:58 UTC</text>
 <line x1="24" y1="82" x2="576" y2="82" stroke="#3d444d"/>
 <g class="in" style="animation-delay:0.20s">
 <text x="24" y="120" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="18" fill="#f0f6fc">README: Projektbeschreibung, Fortschritt und Startanl…</text>
 <text x="24" y="144" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="14" fill="#9198a1"><tspan fill="#2dd4bf">9597255</tspan>  Fehlerfalle · 14h ago</text>
 </g><g class="in" style="animation-delay:0.35s">
 <text x="24" y="182" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="18" fill="#f0f6fc">Add portfolio profile for Hobbook (HB01-HB07 and key …</text>
-<text x="24" y="206" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="14" fill="#9198a1"><tspan fill="#2dd4bf">577c150</tspan>  Hobbook · 16h ago</text>
+<text x="24" y="206" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="14" fill="#9198a1"><tspan fill="#2dd4bf">577c150</tspan>  Hobbook · 17h ago</text>
 </g><g class="in" style="animation-delay:0.50s">
 <text x="24" y="244" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="18" fill="#f0f6fc">AP-6.1: click guide for creating and connecting the G…</text>
 <text x="24" y="268" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="14" fill="#9198a1"><tspan fill="#2dd4bf">d351b7c</tspan>  gitv-platform · 2d ago</text>
