@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="422" viewBox="0 0 600 422" role="img" aria-label="Recent commits: Fehlerfalle: README: Projektbeschreibung, Fortschritt und Startanleitung; Hobbook: Add portfolio profile for Hobbook (HB01-HB07 and key facts); gitv-platform: AP-6.1: click guide for creating and connecting the GitHub App; gitv-platform: AP-8.3: resolve root-relative site links and skip workflow badges in link check; gitv-demo-python: Add gitv-remediate.yml so GitV can open update pull requests (AP-6.3)">
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="422" viewBox="0 0 600 422" role="img" aria-label="Recent commits: gitv-platform: Fix numbering in operations handbook section 9; gitv-platform: Record the first release run (v0.9.0) and the GHCR access step; gitv-platform: Regenerate OpenAPI for 0.9.0; Fehlerfalle: README: Projektbeschreibung, Fortschritt und Startanleitung; Hobbook: Add portfolio profile for Hobbook (HB01-HB07 and key facts)">
 <style>
 .in{opacity:0;animation:in .6s cubic-bezier(.2,.7,.2,1) forwards}
 @keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
@@ -11,22 +11,22 @@
 </style>
 <rect x=".5" y=".5" width="599" height="421" rx="12" fill="#151b23" stroke="#3d444d"/>
 <text x="24" y="42" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">Recent commits</text>
-<text x="24" y="66" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="14" fill="#9198a1">public activity · 2026-12-21 11:58 UTC</text>
+<text x="24" y="66" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="14" fill="#9198a1">public activity · 2026-12-22 12:38 UTC</text>
 <line x1="24" y1="82" x2="576" y2="82" stroke="#3d444d"/>
 <g class="in" style="animation-delay:0.20s">
-<text x="24" y="120" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="18" fill="#f0f6fc">README: Projektbeschreibung, Fortschritt und Startanl…</text>
-<text x="24" y="144" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="14" fill="#9198a1"><tspan fill="#2dd4bf">9597255</tspan>  Fehlerfalle · 14h ago</text>
+<text x="24" y="120" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="18" fill="#f0f6fc">Fix numbering in operations handbook section 9</text>
+<text x="24" y="144" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="14" fill="#9198a1"><tspan fill="#2dd4bf">acd0a3d</tspan>  gitv-platform · 1h ago</text>
 </g><g class="in" style="animation-delay:0.35s">
-<text x="24" y="182" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="18" fill="#f0f6fc">Add portfolio profile for Hobbook (HB01-HB07 and key …</text>
-<text x="24" y="206" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="14" fill="#9198a1"><tspan fill="#2dd4bf">577c150</tspan>  Hobbook · 17h ago</text>
+<text x="24" y="182" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="18" fill="#f0f6fc">Record the first release run (v0.9.0) and the GHCR ac…</text>
+<text x="24" y="206" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="14" fill="#9198a1"><tspan fill="#2dd4bf">8394255</tspan>  gitv-platform · 1h ago</text>
 </g><g class="in" style="animation-delay:0.50s">
-<text x="24" y="244" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="18" fill="#f0f6fc">AP-6.1: click guide for creating and connecting the G…</text>
-<text x="24" y="268" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="14" fill="#9198a1"><tspan fill="#2dd4bf">d351b7c</tspan>  gitv-platform · 2d ago</text>
+<text x="24" y="244" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="18" fill="#f0f6fc">Regenerate OpenAPI for 0.9.0</text>
+<text x="24" y="268" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="14" fill="#9198a1"><tspan fill="#2dd4bf">863960b</tspan>  gitv-platform · 2h ago</text>
 </g><g class="in" style="animation-delay:0.65s">
-<text x="24" y="306" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="18" fill="#f0f6fc">AP-8.3: resolve root-relative site links and skip wor…</text>
-<text x="24" y="330" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="14" fill="#9198a1"><tspan fill="#2dd4bf">0671fcf</tspan>  gitv-platform · 3d ago</text>
+<text x="24" y="306" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="18" fill="#f0f6fc">README: Projektbeschreibung, Fortschritt und Startanl…</text>
+<text x="24" y="330" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="14" fill="#9198a1"><tspan fill="#2dd4bf">9597255</tspan>  Fehlerfalle · 1d ago</text>
 </g><g class="in" style="animation-delay:0.80s">
-<text x="24" y="368" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="18" fill="#f0f6fc">Add gitv-remediate.yml so GitV can open update pull r…</text>
-<text x="24" y="392" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="14" fill="#9198a1"><tspan fill="#2dd4bf">5d5fc13</tspan>  gitv-demo-python · 4d ago</text>
+<text x="24" y="368" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="18" fill="#f0f6fc">Add portfolio profile for Hobbook (HB01-HB07 and key …</text>
+<text x="24" y="392" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="14" fill="#9198a1"><tspan fill="#2dd4bf">577c150</tspan>  Hobbook · 1d ago</text>
 </g>
 </svg>
